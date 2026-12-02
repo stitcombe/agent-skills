@@ -8,7 +8,7 @@ Claude Code:
 
 ```
 /plugin marketplace add https://github.com/stitcombe/agent-skills.git
-/plugin install skills@stitcombe
+/plugin install stitcombe-skills@stitcombe-marketplace
 ```
 
 Other agents (Codex, Cursor, etc.) via [skills](https://github.com/vercel-labs/skills):
@@ -17,7 +17,7 @@ Other agents (Codex, Cursor, etc.) via [skills](https://github.com/vercel-labs/s
 npx skills add https://github.com/stitcombe/agent-skills.git
 ```
 
-Update in Claude Code with `/plugin marketplace update stitcombe`.
+Update in Claude Code with `/plugin marketplace update stitcombe-marketplace`.
 
 ## License
 

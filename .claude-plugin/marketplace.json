@@ -1,17 +1,23 @@
 {
-  "name": "stitcombe",
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "stitcombe-marketplace",
+  "description": "Stephen Titcombe's personal agent skills marketplace.",
   "owner": {
-    "name": "Stephen Titcombe"
-  },
-  "metadata": {
-    "description": "Stephen Titcombe's AI agent skills."
+    "name": "Stephen Titcombe",
+    "url": "https://stitcom.be"
   },
   "plugins": [
     {
-      "name": "skills",
-      "description": "All agent skills in this repo.",
+      "name": "stitcombe-skills",
+      "description": "Stephen Titcombe's personal agent skills.",
       "source": "./",
-      "strict": false
+      "strict": false,
+      "author": {
+        "name": "Stephen Titcombe",
+        "url": "https://stitcom.be"
+      },
+      "homepage": "https://github.com/stitcombe/agent-skills",
+      "license": "MIT"
     }
   ]
 }
